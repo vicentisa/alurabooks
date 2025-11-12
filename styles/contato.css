@@ -1,0 +1,84 @@
+.contato {
+    background-color: var(--branco);
+    padding: 1.5em;
+}
+
+.contato__titulo {
+    background: var(--azul-degrade);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.contato__texto {
+    background: var(--azul-degrade);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    padding: 1em 0;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.3em;
+}
+
+.contato__email {
+    padding: .7em;
+    color: var(--azul-texto);
+    border: 1px solid var(--azul-texto);
+    border-radius: 24px;
+    width: 90%;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.contato__email::placeholder {
+    font-family: var(--fonte-principal);
+    color: var(--azul-degrade);
+    background: url("../assets/Email.svg") no-repeat;
+    background-position: 0.5em;
+    padding-left: 2.5em;
+}
+
+
+
+
+/* LAYOUT TABLET */
+
+@media screen and (min-width: 1024px) {
+    
+    .contato {
+        padding: 3em;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .contato__titulo {
+        font-size: 20px;
+    }
+
+    .contato__email {
+        width: 30%;
+    }
+
+    .contato__descrição {
+        margin-right: 3em;
+        width: 30%;
+    }
+
+}
+
+
+
+
+/* LAYOUT DESK-TOP */
+
+@media screen and (min-width: 1728px) {
+
+    .contato {
+        padding: 4em 40vh;
+    }
+
+}

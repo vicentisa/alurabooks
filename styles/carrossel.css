@@ -1,0 +1,71 @@
+.carrossel__titulo {
+    background-color: var(--branco);
+    text-align: center;
+    text-transform: uppercase;
+    color: var(--laranja-texto);
+    font-size: 18px;
+    font-weight: 700;
+    padding: 1.3em 0 0.5em;
+}
+
+.swiper-wrapper img {
+    width: 100%;
+}
+
+.swiper-button-next, 
+.swiper-button-prev {
+    display: none;
+}
+
+.swiper-pagination {
+    position: initial;
+    margin: .5em 0;
+}
+
+
+
+
+/* LAYOUT TABLET */
+
+@media screen and (min-width: 1024px) {
+    
+    .carrossel__titulo {
+        font-size: 26px;
+    }
+    .swiper-pagination {
+        margin: 2em 0 3em 0;
+    }
+
+    .swiper {
+        width: 60%;
+    }
+    .swiper-button-prev,
+    .swiper-button-next {
+        display: block;
+        top: 60%;
+    }
+
+}
+
+
+
+/* LAYOUT DESK-TOP */
+
+@media screen and (min-width: 1728px) {
+
+    .carrossel__conteiner {
+        display: flex;
+        margin: 0 20vw 3em 20vw;
+        align-items: center;
+    }
+
+    .swiper-pagination {
+    position: initial;
+    margin: 2em 0;
+    }
+
+    .swiper {
+        width: 50%;
+    }
+
+}
